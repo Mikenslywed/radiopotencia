@@ -35,7 +35,7 @@ const RadioPage = () => {
   const schedule = [
     { time: '06:00 - 08:00', program: 'Despertando en Fe', host: 'Radio Tele Potencia', description: 'Comienza tu día con música inspiradora y reflexiones bíblicas' },
     { time: '08:00 - 10:00', program: 'Música Cristiana', host: 'Radio Tele Potencia', description: 'Los mejores éxitos de música cristiana contemporánea' },
-    { time: '10:00 - 12:00', program: 'Estudio Bíblico', host: 'Pastora María', description: 'Profundizando en la Palabra de Dios' },
+    { time: '10:00 - 12:00', program: 'Estudio Bíblico', host: 'Radio Tele Potencia', description: 'Profundizando en la Palabra de Dios' },
     { time: '12:00 - 14:00', program: 'Alabanza al Mediodía', host: 'Coro Internacional', description: 'Himnos tradicionales y alabanzas modernas' },
     { time: '14:00 - 16:00', program: 'Testimonios de Fe', host: 'Hermanos en Cristo', description: 'Historias reales de transformación y milagros' },
     { time: '16:00 - 18:00', program: 'Música Juvenil', host: 'DJ Cristiano', description: 'Música cristiana para los jóvenes de hoy' },
