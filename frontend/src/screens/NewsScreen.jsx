@@ -32,7 +32,7 @@ const NewsScreen = () => {
       title: 'Movimiento Cristiano Juvenil Crece 40%',
       excerpt: 'Estudio revela crecimiento significativo de grupos cristianos en universidades latinoamericanas.',
       content: 'Los grupos de estudio bíblico y las organizaciones cristianas estudiantiles han experimentado un crecimiento sin precedentes, con jóvenes de 18 a 25 años buscando propósito y comunidad en sus años formativos. Este fenómeno se extiende por todo el continente.',
-      author: 'Dra. Carmen Silva',
+      author: 'Radio Tele Potencia',
       date: '2024-01-12',
       readTime: '3 min',
       category: 'internacional',
