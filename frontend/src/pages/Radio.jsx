@@ -39,7 +39,7 @@ const RadioPage = () => {
     { time: '12:00 - 14:00', program: 'Alabanza al Mediodía', host: 'Coro Internacional', description: 'Himnos tradicionales y alabanzas modernas' },
     { time: '14:00 - 16:00', program: 'Testimonios de Fe', host: 'Hermanos en Cristo', description: 'Historias reales de transformación y milagros' },
     { time: '16:00 - 18:00', program: 'Música Juvenil', host: 'DJ Cristiano', description: 'Música cristiana para los jóvenes de hoy' },
-    { time: '18:00 - 20:00', program: 'Palabra de Esperanza', host: 'Pastor Juan', description: 'Mensajes de aliento y fortaleza espiritual' },
+    { time: '18:00 - 20:00', program: 'Palabra de Esperanza', host: 'Radio Tele Potencia', description: 'Mensajes de aliento y fortaleza espiritual' },
     { time: '20:00 - 22:00', program: 'Noche de Adoración', host: 'Ministerio de Música', description: 'Tiempo especial de adoración y alabanza' },
     { time: '22:00 - 06:00', program: 'Música Nocturna', host: 'Radio Automática', description: 'Música suave y oraciones para descansar en paz' }
   ];
