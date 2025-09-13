@@ -46,7 +46,7 @@ const RadioScreen = () => {
     { time: '12:00-14:00', program: 'Alabanza al Mediodía', host: 'Coro Internacional' },
     { time: '14:00-16:00', program: 'Testimonios de Fe', host: 'Hermanos en Cristo' },
     { time: '16:00-18:00', program: 'Música Juvenil', host: 'DJ Cristiano' },
-    { time: '18:00-20:00', program: 'Palabra de Esperanza', host: 'Pastor Juan' },
+    { time: '18:00-20:00', program: 'Palabra de Esperanza', host: 'Radio Tele Potencia' },
     { time: '20:00-22:00', program: 'Noche de Adoración', host: 'Ministerio Musical' },
     { time: '22:00-06:00', program: 'Música Nocturna', host: 'Radio Automática' }
   ];
