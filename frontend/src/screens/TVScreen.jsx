@@ -34,9 +34,9 @@ const TVScreen = () => {
 
   const upcomingPrograms = [
     {
-      day: 'Domingo',
+      day: 'Sábado',
       time: '10:00 AM',
-      title: 'Servicio Dominical',
+      title: 'Escuela Sabática',
       duration: '2h',
       type: 'live'
     },
