@@ -54,7 +54,7 @@ const NewsScreen = () => {
       title: 'Nueva Serie: "Profundizando en las Escrituras"',
       excerpt: 'Serie especial de 12 semanas explorando los libros proféticos con herramientas modernas.',
       content: 'Esta serie combina exégesis bíblica tradicional con recursos digitales interactivos, permitiendo a los participantes una comprensión más profunda de la Palabra de Dios y su aplicación práctica.',
-      author: 'Pastor David Hernández',
+      author: 'Radio Tele Potencia',
       date: '2024-01-08',
       readTime: '2 min',
       category: 'iglesia',
