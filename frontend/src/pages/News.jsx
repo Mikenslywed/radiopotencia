@@ -46,7 +46,7 @@ const News = () => {
       title: 'Testimonio: "Dios Restauró Mi Matrimonio Cuando Todo Parecía Perdido"',
       excerpt: 'María y José comparten cómo la fe y la oración transformaron su relación después de años de dificultades y separación.',
       content: 'Después de 15 años de matrimonio y al borde del divorcio, esta pareja descubrió el poder restaurador de Dios en su relación. Su testimonio ha inspirado a cientos de parejas.',
-      author: 'Familia Martínez',
+      author: 'Radio Tele Potencia',
       date: '2024-01-10',
       readTime: '4 min',
       category: 'testimonios',
