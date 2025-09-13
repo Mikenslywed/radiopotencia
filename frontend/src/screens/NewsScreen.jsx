@@ -43,7 +43,7 @@ const NewsScreen = () => {
       title: '"Dios Restauró Mi Matrimonio"',
       excerpt: 'María y José comparten cómo la fe transformó su relación después de años de dificultades.',
       content: 'Después de 15 años de matrimonio y al borde del divorcio, esta pareja descubrió el poder restaurador de Dios en su relación. Su testimonio ha inspirado a cientos de parejas que enfrentan crisis similares.',
-      author: 'Familia Martínez',
+      author: 'Radio Tele Potencia',
       date: '2024-01-10',
       readTime: '4 min',
       category: 'testimonios',
