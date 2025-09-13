@@ -40,7 +40,7 @@ const RadioScreen = () => {
   };
 
   const schedule = [
-    { time: '06:00-08:00', program: 'Despertando en Fe', host: 'Pastor Miguel' },
+    { time: '06:00-08:00', program: 'Despertando en Fe', host: 'Radio Tele Potencia' },
     { time: '08:00-10:00', program: 'Música Cristiana', host: 'Radio Automática' },
     { time: '10:00-12:00', program: 'Estudio Bíblico', host: 'Pastora María' },
     { time: '12:00-14:00', program: 'Alabanza al Mediodía', host: 'Coro Internacional' },
