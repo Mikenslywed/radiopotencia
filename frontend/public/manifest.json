@@ -1,0 +1,25 @@
+{
+  "name": "Radio Tele Potencia International",
+  "short_name": "TelePotencia",
+  "description": "Radio y televisión cristiana internacional - Luz y esperanza al mundo",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A1D37",
+  "theme_color": "#0A1D37",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMjQiIGZpbGw9IiMwQTFEMzciLz4KPHN2ZyB4PSI0OCIgeT0iNDgiIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNGRkQ3MDAiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KPHN0eWxlPi5zdDAse2ZpbGw6bm9uZTtzdHJva2U6I0ZGRDCWG07c3Ryb2tlLXdpZHRoOjI7fTwvc3R5bGU+CjxwYXRoIGQ9Ik0xNCAxMWEyIDIgMCAwIDEtMiAySDR2LTJoOGEyIDIgMCAwIDEgMi0yWiIvPgo8cGF0aCBkPSJNNCAxNGEyIDIgMCAwIDEgMi0yaDhWOUg2YTIgMiAwIDAgMS0yLTJaIi8+CjxwYXRoIGQ9Im0xOC41IDEzIDQtNCIvPgo8cGF0aCBkPSJtMjEuNSAxMS41LTQgNCIvPgo8L3N2Zz4KPC9zdmc+",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iNjQiIGZpbGw9IiMwQTFEMzciLz4KPHN2ZyB4PSIxMjgiIHk9IjEyOCIgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyNTYiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZENzAwIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CjxzdHlsZT4uc3QwIHtmaWxsOm5vbmU7c3Ryb2tlOiNGRkQ3MDA7c3Ryb2tlLXdpZHRoOjI7fTwvc3R5bGU+CjxwYXRoIGQ9Ik0xNCAxMWEyIDIgMCAwIDEtMiAySDR2LTJoOGEyIDIgMCAwIDEgMi0yWiIvPgo8cGF0aCBkPSJNNCAxNGEyIDIgMCAwIDEgMi0yaDhWOUg2YTIgMiAwIDAgMS0yLTJaIi8+CjxwYXRoIGQ9Im0xOC41IDEzIDQtNCIvPgo8cGF0aCBkPSJtMjEuNSAxMS41LTQgNCIvPgo8L3N2Zz4KPC9zdmc+",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["music", "entertainment", "lifestyle"],
+  "lang": "es",
+  "dir": "ltr"
+}
