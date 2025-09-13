@@ -57,7 +57,7 @@ const News = () => {
       title: 'Nueva Serie de Estudios Bíblicos: "Profundizando en las Escrituras"',
       excerpt: 'Iniciamos una serie especial de 12 semanas explorando los libros proféticos del Antiguo Testamento con herramientas de estudio modernas.',
       content: 'Esta serie combina exégesis bíblica tradicional con recursos digitales interactivos, permitiendo a los participantes una comprensión más profunda de la Palabra de Dios.',
-      author: 'Pastor David Hernández',
+      author: 'Radio Tele Potencia',
       date: '2024-01-08',
       readTime: '2 min',
       category: 'enseñanza',
