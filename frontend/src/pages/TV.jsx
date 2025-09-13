@@ -32,9 +32,9 @@ const TVPage = () => {
 
   const upcomingPrograms = [
     {
-      time: 'Domingo 10:00 AM',
-      title: 'Servicio Dominical',
-      description: 'Culto principal con predicación, alabanza y adoración en vivo',
+      time: 'Sábado 10:00 AM',
+      title: 'Escuela Sabática',
+      description: 'Estudio de la Biblia, predicación y adoración adventista',
       duration: '2 horas'
     },
     {
