@@ -70,7 +70,7 @@ const TVScreen = () => {
       thumbnail: '🔥'
     },
     {
-      title: 'Servicio Dominical Especial',
+      title: 'Escuela Sabática Especial',
       date: 'Hace 1 semana',
       thumbnail: '⛪'
     },
