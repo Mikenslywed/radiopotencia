@@ -20,7 +20,7 @@ const NewsScreen = () => {
       title: 'Gran Conferencia de Avivamiento 2024',
       excerpt: 'Miles se congregan en búsqueda de renovación espiritual durante tres días de conferencias transformadoras.',
       content: 'Durante tres días intensos de oración, adoración y enseñanza, miles de cristianos se reunieron para buscar un nuevo avivamiento en sus vidas. Los testimonios de sanidad y restauración marcaron cada sesión, con predicadores internacionales compartiendo mensajes poderosos que tocaron corazones y transformaron vidas.',
-      author: 'Pastor Miguel Rodríguez',
+      author: 'Radio Tele Potencia',
       date: '2024-01-15',
       readTime: '5 min',
       category: 'eventos',
